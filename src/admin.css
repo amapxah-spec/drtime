@@ -754,3 +754,84 @@ html[data-ui-theme="dark"] .gm-dashboard .gm-status.negative,html[data-ui-theme=
 .rx-entry-dispense-table th:nth-child(1){width:7%}.rx-entry-dispense-table th:nth-child(2){width:35%}.rx-entry-dispense-table th:nth-child(3){width:36%}.rx-entry-dispense-table th:nth-child(4){width:22%}
 .rx-entry-dispense-table tbody tr{height:27px}
 @media(max-width:620px){.rx-entry-dispense-table{font-size:8px}.rx-entry-dispense-table th,.rx-entry-dispense-table td{padding:4px 2px}}
+
+
+/* v0.15.4 — mobile staff navigation: readable two-row menu, no compressed labels. */
+@media (max-width: 760px) {
+  .gm-dashboard-overlay .gm-sidebar {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-height: none !important;
+    height: auto !important;
+    padding: 9px 10px 10px !important;
+    gap: 8px !important;
+    overflow: visible !important;
+  }
+  .gm-dashboard-overlay .gm-side-nav {
+    display: grid !important;
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    align-items: stretch !important;
+    gap: 6px !important;
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+  .gm-dashboard-overlay .gm-side-nav button {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: initial !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 58px !important;
+    height: auto !important;
+    padding: 7px 5px !important;
+    gap: 5px !important;
+    white-space: normal !important;
+    text-align: center !important;
+    overflow: hidden !important;
+  }
+  .gm-dashboard-overlay .gm-side-nav button span {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    font-size: clamp(9px, 2.6vw, 11px) !important;
+    line-height: 1.25 !important;
+    text-align: center !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+  }
+  .gm-dashboard-overlay .gm-side-nav button svg {
+    width: 18px !important;
+    height: 18px !important;
+    flex: 0 0 18px !important;
+  }
+  .gm-dashboard-overlay .gm-side-bottom {
+    display: flex !important;
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    justify-content: flex-end !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+  }
+  .gm-dashboard-overlay .gm-side-bottom .gm-user-chip { display: none !important; }
+  .gm-dashboard-overlay .gm-side-bottom .gm-logout {
+    min-height: 34px !important;
+    width: auto !important;
+    padding: 4px 10px !important;
+    font-size: 10px !important;
+  }
+}
+@media (max-width: 420px) {
+  .gm-dashboard-overlay .gm-side-nav { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  .gm-dashboard-overlay .gm-side-nav button { min-height: 54px !important; padding: 6px 3px !important; }
+  .gm-dashboard-overlay .gm-side-nav button span { font-size: 9px !important; }
+}
