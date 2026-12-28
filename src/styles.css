@@ -2363,29 +2363,39 @@ body{font-family:Inter,"Noto Sans",system-ui,-apple-system,BlinkMacSystemFont,"S
 @media(prefers-reduced-motion:reduce){.dt-soft-dashboard-hero,.dt-soft-float,.dt-soft-bars span{animation:none!important;transition:none!important}}
 
 
-/* v0.20.1 — keep the 7-column appointment calendar legible on narrow phones.
-   Override legacy tiny-screen rules that allowed weekday labels to wrap vertically. */
-.dt-booking-modal .booking-calendar-column,
-.dt-booking-modal .booking-surface-card {
+/* v0.20.2 — fix booking calendar sizing on desktop and keep day numbers on one line.
+   The live dialog uses .dt-booking-modal-v2 (not .dt-booking-modal). */
+@media (min-width: 761px) {
+  .booking-modal.dt-booking-modal-v2 {
+    width: min(1040px, calc(100vw - 48px)) !important;
+    max-width: 1040px !important;
+  }
+  .dt-booking-modal-v2 .booking-modal-workspace {
+    grid-template-columns: minmax(0, 1.12fr) minmax(310px, .88fr) !important;
+    gap: 17px !important;
+  }
+}
+.dt-booking-modal-v2 .booking-calendar-column,
+.dt-booking-modal-v2 .booking-surface-card {
   box-sizing: border-box !important;
   width: 100% !important;
   min-width: 0 !important;
   max-width: 100% !important;
 }
-.dt-booking-modal .booking-month-grid {
+.dt-booking-modal-v2 .booking-month-grid {
   display: grid !important;
   grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
   width: 100% !important;
   min-width: 0 !important;
   max-width: 100% !important;
   box-sizing: border-box !important;
-  gap: clamp(2px, 1.15vw, 7px) !important;
+  gap: clamp(3px, .55vw, 7px) !important;
 }
-.dt-booking-modal .booking-month-grid.booking-month-weekdays span {
+.dt-booking-modal-v2 .booking-month-grid.booking-month-weekdays span {
   display: block !important;
   min-width: 0 !important;
   padding: 5px 0 !important;
-  font-size: clamp(8px, 2.25vw, 10px) !important;
+  font-size: clamp(8px, .72vw, 10px) !important;
   line-height: 1.2 !important;
   letter-spacing: 0 !important;
   white-space: nowrap !important;
@@ -2393,37 +2403,42 @@ body{font-family:Inter,"Noto Sans",system-ui,-apple-system,BlinkMacSystemFont,"S
   overflow-wrap: normal !important;
   text-align: center !important;
 }
-.dt-booking-modal .booking-month-day,
-.dt-booking-modal .booking-month-empty {
+.dt-booking-modal-v2 .booking-month-day,
+.dt-booking-modal-v2 .booking-month-empty {
   box-sizing: border-box !important;
   width: 100% !important;
   min-width: 0 !important;
 }
-.dt-booking-modal .booking-month-day {
+.dt-booking-modal-v2 .booking-month-day {
   min-height: 48px !important;
-  padding: 5px 0 !important;
+  padding: 5px 2px !important;
   gap: 4px !important;
 }
-.dt-booking-modal .booking-month-day strong {
-  font-size: clamp(12px, 3.7vw, 15px) !important;
+.dt-booking-modal-v2 .booking-month-day strong {
+  display: block !important;
+  white-space: nowrap !important;
+  word-break: keep-all !important;
+  overflow-wrap: normal !important;
+  font-size: clamp(12px, 1vw, 15px) !important;
   line-height: 1.15 !important;
   font-variant-numeric: tabular-nums !important;
 }
-.dt-booking-modal .booking-month-day small {
+.dt-booking-modal-v2 .booking-month-day small {
   max-width: 100% !important;
-  font-size: clamp(6px, 1.8vw, 8px) !important;
+  font-size: clamp(6px, .58vw, 8px) !important;
   line-height: 1.15 !important;
   white-space: nowrap !important;
 }
-.dt-booking-modal .booking-month-empty { min-height: 48px !important; }
-
+.dt-booking-modal-v2 .booking-month-empty { min-height: 48px !important; }
+@media (max-width: 760px) {
+  .dt-booking-modal-v2 .booking-modal-workspace { grid-template-columns: minmax(0, 1fr) !important; }
+  .dt-booking-modal-v2 .booking-month-grid { gap: clamp(2px, 1.15vw, 7px) !important; }
+  .dt-booking-modal-v2 .booking-month-grid.booking-month-weekdays span { font-size: clamp(8px, 2.25vw, 10px) !important; }
+}
 @media (max-width: 380px) {
-  .dt-booking-modal .booking-surface-card { padding-left: 9px !important; padding-right: 9px !important; }
-  .dt-booking-modal .booking-month-grid { gap: 2px !important; }
-  .dt-booking-modal .booking-month-grid.booking-month-weekdays span {
-    font-size: 7.5px !important;
-    letter-spacing: -.15px !important;
-  }
-  .dt-booking-modal .booking-month-day { min-height: 45px !important; }
-  .dt-booking-modal .booking-month-day strong { font-size: 12px !important; }
+  .dt-booking-modal-v2 .booking-surface-card { padding-left: 9px !important; padding-right: 9px !important; }
+  .dt-booking-modal-v2 .booking-month-grid { gap: 2px !important; }
+  .dt-booking-modal-v2 .booking-month-grid.booking-month-weekdays span { font-size: 7.5px !important; letter-spacing: -.15px !important; }
+  .dt-booking-modal-v2 .booking-month-day { min-height: 45px !important; }
+  .dt-booking-modal-v2 .booking-month-day strong { font-size: 12px !important; }
 }
