@@ -2442,3 +2442,40 @@ body{font-family:Inter,"Noto Sans",system-ui,-apple-system,BlinkMacSystemFont,"S
   .dt-booking-modal-v2 .booking-month-day { min-height: 45px !important; }
   .dt-booking-modal-v2 .booking-month-day strong { font-size: 12px !important; }
 }
+
+
+/* v0.20.3 — desktop booking calendar must have enough width for 7 readable day cells. */
+@media (min-width: 900px) {
+  .booking-modal.dt-booking-modal-v2 {
+    width: min(1120px, calc(100vw - 56px)) !important;
+    max-width: 1120px !important;
+  }
+  .dt-booking-modal-v2 .booking-modal-workspace {
+    display: grid !important;
+    grid-template-columns: minmax(430px, 1.12fr) minmax(340px, .88fr) !important;
+    align-items: start !important;
+    gap: 18px !important;
+  }
+  .dt-booking-modal-v2 .booking-calendar-column,
+  .dt-booking-modal-v2 .booking-calendar-column > .booking-surface-card {
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+  .dt-booking-modal-v2 .booking-month-grid {
+    grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+  }
+  .dt-booking-modal-v2 .booking-month-day {
+    min-width: 0 !important;
+    overflow: hidden !important;
+  }
+  .dt-booking-modal-v2 .booking-month-day strong {
+    display: block !important;
+    width: 100% !important;
+    white-space: nowrap !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+    writing-mode: horizontal-tb !important;
+    font-size: 15px !important;
+    line-height: 1.2 !important;
+  }
+}
