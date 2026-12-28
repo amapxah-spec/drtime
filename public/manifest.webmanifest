@@ -1,0 +1,56 @@
+{
+  "name": "DrTime — Эмнэлгийн цаг захиалга",
+  "short_name": "DrTime",
+  "lang": "mn",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EDF2FA",
+  "theme_color": "#EDF2FA",
+  "icons": [
+    {
+      "src": "/drtime-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/drtime-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "description": "Өмнөговь аймгийн хувийн эмнэлгүүдийн цагийг гар утаснаасаа хурдан, хялбар захиалаарай.",
+  "orientation": "portrait-primary",
+  "categories": [
+    "health",
+    "medical",
+    "lifestyle"
+  ],
+  "shortcuts": [
+    {
+      "name": "Эмнэлэг сонгох",
+      "short_name": "Эмнэлгүүд",
+      "url": "/#clinics",
+      "icons": [
+        {
+          "src": "/drtime-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Цаг захиалах заавар",
+      "short_name": "Заавар",
+      "url": "/#how",
+      "icons": [
+        {
+          "src": "/drtime-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
