@@ -2615,3 +2615,50 @@ body{font-family:Inter,"Noto Sans",system-ui,-apple-system,BlinkMacSystemFont,"S
 @media(prefers-reduced-transparency:reduce){
   .app-shell[data-user-theme="glass"] :is(.dt-header-v2,.dt-soft-dashboard-hero,.dt-proof-item,.dt-clinic-card,.dt-steps-grid .step-card,.dt-booking-modal,.dt-mobile-tabbar-v2){backdrop-filter:none!important;background:rgba(255,255,255,.94)!important}
 }
+
+
+/* v0.21.1 — clinic profile doctor portraits: larger 2:3 vertical frames. */
+.clinic-modal .doctor-row {
+  grid-template-columns: 100px minmax(0, 1fr) !important;
+  align-items: start !important;
+}
+.clinic-modal .doctor-photo {
+  width: 96px !important;
+  height: 144px !important;
+  aspect-ratio: 2 / 3 !important;
+  border-radius: 16px !important;
+  grid-row: span 2 !important;
+  align-self: start !important;
+  overflow: hidden !important;
+}
+.clinic-modal .doctor-photo img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center top !important;
+}
+@media (max-width: 760px) {
+  .clinic-modal .doctor-row {
+    grid-template-columns: 100px minmax(0, 1fr) !important;
+    gap: 10px 14px !important;
+  }
+  .clinic-modal .doctor-photo {
+    width: 96px !important;
+    height: 144px !important;
+    border-radius: 15px !important;
+  }
+  .clinic-modal .doctor-services {
+    grid-column: 2 !important;
+  }
+}
+@media (max-width: 380px) {
+  .clinic-modal .doctor-row {
+    grid-template-columns: 86px minmax(0, 1fr) !important;
+    gap: 9px 10px !important;
+  }
+  .clinic-modal .doctor-photo {
+    width: 82px !important;
+    height: 123px !important;
+  }
+}
