@@ -2479,3 +2479,139 @@ body{font-family:Inter,"Noto Sans",system-ui,-apple-system,BlinkMacSystemFont,"S
     line-height: 1.2 !important;
   }
 }
+
+
+/* v0.21.0 — Aurora Glass theme: translucent, luminous alternative to day/night. */
+.app-shell[data-user-theme="glass"]{
+  --glass-ink:#172b50;--glass-muted:#627895;--glass-line:rgba(255,255,255,.72);
+  background:radial-gradient(ellipse at 12% 4%,rgba(124,166,255,.30),transparent 34%),
+    radial-gradient(ellipse at 88% 18%,rgba(193,151,255,.27),transparent 31%),
+    radial-gradient(ellipse at 55% 85%,rgba(107,220,222,.22),transparent 38%),
+    linear-gradient(145deg,#e9f2ff 0%,#f4efff 48%,#e7f8f8 100%)!important;
+  color:var(--glass-ink);
+}
+.app-shell[data-user-theme="glass"] .dt-header-v2{
+  background:rgba(255,255,255,.48)!important;
+  border:1px solid rgba(255,255,255,.78)!important;
+  box-shadow:0 12px 34px rgba(76,103,158,.10),inset 0 1px 0 rgba(255,255,255,.9)!important;
+  backdrop-filter:blur(24px) saturate(165%);-webkit-backdrop-filter:blur(24px) saturate(165%);
+}
+.app-shell[data-user-theme="glass"] .dt-brand-v2 .brand-copy strong,
+.app-shell[data-user-theme="glass"] .dt-directory-heading h2,
+.app-shell[data-user-theme="glass"] .dt-how-v2 .center-heading h2,
+.app-shell[data-user-theme="glass"] .dt-security-v2 .security-copy h2{color:#18345d}
+.app-shell[data-user-theme="glass"] .dt-brand-v2 .brand-copy small,
+.app-shell[data-user-theme="glass"] .dt-main-nav-v2 a{color:#617895}
+.app-shell[data-user-theme="glass"] .dt-main-nav-v2,
+.app-shell[data-user-theme="glass"] .dt-header-icon-button,
+.app-shell[data-user-theme="glass"] .dt-theme-button-v2,
+.app-shell[data-user-theme="glass"] .dt-menu-button-v2{
+  background:rgba(255,255,255,.42)!important;border:1px solid rgba(255,255,255,.82)!important;
+  color:#31527f!important;box-shadow:7px 8px 20px rgba(76,103,158,.10),inset 1px 1px 0 #fff!important;
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+}
+.app-shell[data-user-theme="glass"] .dt-main-nav-v2 a:hover{background:rgba(255,255,255,.65);border-radius:12px;color:#315bd2}
+.app-shell[data-user-theme="glass"] .dt-hero-v2{
+  background:linear-gradient(115deg,rgba(233,242,255,.68),rgba(239,232,255,.50) 58%,rgba(224,248,248,.58))!important;
+}
+.app-shell[data-user-theme="glass"] .dt-hero-v2:before{opacity:.32;background-image:radial-gradient(rgba(73,108,173,.18) .8px,transparent .8px)}
+.app-shell[data-user-theme="glass"] .dt-hero-copy h1{color:#18345d}
+.app-shell[data-user-theme="glass"] .dt-hero-copy h1 span{color:#426fe0}
+.app-shell[data-user-theme="glass"] .dt-hero-lead,
+.app-shell[data-user-theme="glass"] .dt-hero-trust-row{color:#617895}
+.app-shell[data-user-theme="glass"] .dt-eyebrow,
+.app-shell[data-user-theme="glass"] .dt-hero-search-shell,
+.app-shell[data-user-theme="glass"] .dt-quick-secondary,
+.app-shell[data-user-theme="glass"] .dt-soft-dashboard-hero{
+  background:rgba(255,255,255,.48)!important;border:1px solid rgba(255,255,255,.82)!important;
+  box-shadow:0 18px 48px rgba(73,100,158,.12),inset 0 1px 0 rgba(255,255,255,.95)!important;
+  backdrop-filter:blur(22px) saturate(155%);-webkit-backdrop-filter:blur(22px) saturate(155%);
+}
+.app-shell[data-user-theme="glass"] .dt-hero-search-shell input{color:#18345d}
+.app-shell[data-user-theme="glass"] .dt-soft-dash-title strong,
+.app-shell[data-user-theme="glass"] .dt-soft-week-title strong,
+.app-shell[data-user-theme="glass"] .dt-soft-calendar-heading strong{color:#23436d}
+.app-shell[data-user-theme="glass"] .dt-soft-dash-icon,
+.app-shell[data-user-theme="glass"] .dt-soft-availability-card,
+.app-shell[data-user-theme="glass"] .dt-soft-week-card,
+.app-shell[data-user-theme="glass"] .dt-soft-calendar-card,
+.app-shell[data-user-theme="glass"] .dt-soft-days-row>div,
+.app-shell[data-user-theme="glass"] .dt-soft-time-chips span{
+  background:rgba(255,255,255,.52)!important;border:1px solid rgba(255,255,255,.82)!important;
+  box-shadow:0 8px 22px rgba(75,103,157,.08),inset 0 1px 0 rgba(255,255,255,.95)!important;
+}
+.app-shell[data-user-theme="glass"] .dt-soft-days-row b{color:#294a77}
+.app-shell[data-user-theme="glass"] .dt-soft-days-row small,
+.app-shell[data-user-theme="glass"] .dt-soft-dash-foot,
+.app-shell[data-user-theme="glass"] .dt-soft-availability-card>small{color:#7286a2}
+.app-shell[data-user-theme="glass"] .dt-soft-float,
+.app-shell[data-user-theme="glass"] .dt-proof-item,
+.app-shell[data-user-theme="glass"] .dt-clinic-card,
+.app-shell[data-user-theme="glass"] .dt-clinic-skeleton,
+.app-shell[data-user-theme="glass"] .dt-steps-grid .step-card,
+.app-shell[data-user-theme="glass"] .dt-security-v2,
+.app-shell[data-user-theme="glass"] .dt-partner-v2 .partner-panel{
+  background:rgba(255,255,255,.50)!important;border:1px solid rgba(255,255,255,.84)!important;
+  box-shadow:0 14px 36px rgba(72,99,153,.10),inset 0 1px 0 rgba(255,255,255,.95)!important;
+  backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);
+}
+.app-shell[data-user-theme="glass"] .dt-proof-item strong,
+.app-shell[data-user-theme="glass"] .dt-clinic-card h3,
+.app-shell[data-user-theme="glass"] .dt-steps-grid .step-card h3,
+.app-shell[data-user-theme="glass"] .dt-partner-v2 .partner-panel-copy h2{color:#203e68}
+.app-shell[data-user-theme="glass"] .dt-proof-item small,
+.app-shell[data-user-theme="glass"] .dt-clinic-card-copy p,
+.app-shell[data-user-theme="glass"] .dt-directory-heading p,
+.app-shell[data-user-theme="glass"] .dt-steps-grid .step-card p,
+.app-shell[data-user-theme="glass"] .dt-security-v2 .security-copy p,
+.app-shell[data-user-theme="glass"] .dt-partner-v2 .partner-panel-copy p{color:#6c809d}
+.app-shell[data-user-theme="glass"] .dt-clinic-card-type,
+.app-shell[data-user-theme="glass"] .dt-specialty-chip,
+.app-shell[data-user-theme="glass"] .dt-clinic-count-card{
+  background:rgba(255,255,255,.52)!important;border-color:rgba(255,255,255,.85)!important;color:#4e6689;
+  box-shadow:0 5px 16px rgba(75,103,157,.07),inset 0 1px 0 #fff!important;
+}
+.app-shell[data-user-theme="glass"] .dt-specialty-chip.active,
+.app-shell[data-user-theme="glass"] .dt-quick-primary,
+.app-shell[data-user-theme="glass"] .dt-booking-submit{background:linear-gradient(135deg,#6389ef,#8d72e8)!important;color:#fff!important;border:1px solid rgba(255,255,255,.55)!important;box-shadow:0 9px 22px rgba(100,117,222,.24)!important}
+.app-shell[data-user-theme="glass"] .dt-how-v2{background:linear-gradient(135deg,rgba(225,236,255,.58),rgba(243,232,255,.48))!important;border-color:rgba(255,255,255,.6)}
+.app-shell[data-user-theme="glass"] .dt-booking-modal,
+.app-shell[data-user-theme="glass"] .booking-lookup-modal,
+.app-shell[data-user-theme="glass"] .clinic-modal,
+.app-shell[data-user-theme="glass"] .partner-modal{
+  background:rgba(246,249,255,.84)!important;border:1px solid rgba(255,255,255,.9)!important;
+  box-shadow:0 25px 80px rgba(49,68,116,.20)!important;backdrop-filter:blur(26px) saturate(160%);-webkit-backdrop-filter:blur(26px) saturate(160%);
+}
+.app-shell[data-user-theme="glass"] .booking-surface-card,
+.app-shell[data-user-theme="glass"] .booking-summary-card,
+.app-shell[data-user-theme="glass"] .booking-patient-card,
+.app-shell[data-user-theme="glass"] .booking-lookup-card{
+  background:rgba(255,255,255,.58)!important;border-color:rgba(255,255,255,.88)!important;
+  box-shadow:0 8px 25px rgba(73,99,150,.08),inset 0 1px 0 #fff!important;
+}
+.app-shell[data-user-theme="glass"] .dt-booking-modal :is(h1,h2,h3,p,label,span,strong),
+.app-shell[data-user-theme="glass"] .booking-lookup-modal :is(h1,h2,h3,p,label,span,strong),
+.app-shell[data-user-theme="glass"] .clinic-modal :is(h1,h2,h3,p,label,span,strong),
+.app-shell[data-user-theme="glass"] .partner-modal :is(h1,h2,h3,p,label,span,strong){color:#29466e}
+.app-shell[data-user-theme="glass"] .booking-month-day,
+.app-shell[data-user-theme="glass"] .time-grid button,
+.app-shell[data-user-theme="glass"] .dt-form-v2 .form-input,
+.app-shell[data-user-theme="glass"] .dt-otp-step-v2 .otp-input{
+  background:rgba(255,255,255,.72)!important;border-color:rgba(174,194,226,.55)!important;color:#29466e!important;
+  box-shadow:inset 1px 1px 3px rgba(70,98,153,.05),0 3px 9px rgba(70,98,153,.05)!important;
+}
+.app-shell[data-user-theme="glass"] .booking-month-day.active,
+.app-shell[data-user-theme="glass"] .time-grid button.selected{background:linear-gradient(135deg,#648bf0,#8b75e9)!important;color:#fff!important}
+.app-shell[data-user-theme="glass"] .dt-footer-v2{background:rgba(28,49,83,.94)!important;color:#eaf2ff}
+.app-shell[data-user-theme="glass"] .dt-footer-v2 a,
+.app-shell[data-user-theme="glass"] .dt-footer-v2 p{color:#c7d8f2}
+.app-shell[data-user-theme="glass"] .dt-mobile-tabbar-v2{
+  background:rgba(255,255,255,.58)!important;border:1px solid rgba(255,255,255,.9)!important;
+  box-shadow:0 12px 32px rgba(76,103,158,.16),inset 0 1px 0 #fff!important;
+  backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);
+}
+.app-shell[data-user-theme="glass"] .dt-mobile-tabbar-v2 .mobile-tabbar-item{color:#657c9c}
+.app-shell[data-user-theme="glass"] .dt-mobile-tabbar-v2 .mobile-tabbar-item.active{background:linear-gradient(135deg,#6389ef,#8d72e8)!important;color:#fff!important}
+@media(prefers-reduced-transparency:reduce){
+  .app-shell[data-user-theme="glass"] :is(.dt-header-v2,.dt-soft-dashboard-hero,.dt-proof-item,.dt-clinic-card,.dt-steps-grid .step-card,.dt-booking-modal,.dt-mobile-tabbar-v2){backdrop-filter:none!important;background:rgba(255,255,255,.94)!important}
+}
