@@ -172,7 +172,7 @@ function App() {
   const [selectedClinic, setSelectedClinic] = useState<Clinic | null>(null);
   const [mobileMenu, setMobileMenu] = useState(false);
   const [activeMobileTab, setActiveMobileTab] = useState<'home' | 'clinics' | 'my-bookings' | 'staff'>('home');
-  const [userTheme, setUserTheme] = useState<'light' | 'dark'>(() => { try { return window.localStorage.getItem('drtime-ui-theme') === 'dark' ? 'dark' : 'light'; } catch { return 'light'; } });
+  const [userTheme, setUserTheme] = useState<'light' | 'dark' | 'glass'>(() => { try { const saved = window.localStorage.getItem('drtime-ui-theme'); return saved === 'dark' || saved === 'glass' ? saved : 'light'; } catch { return 'light'; } });
   const [userFontScale] = useState(() => { try { const stored = window.localStorage.getItem('drtime-font-scale'); if (!stored) return 1; const value = Number(stored); return Number.isFinite(value) ? Math.max(0.9, Math.min(1.2, value)) : 1; } catch { return 1; } });
   const [adminOpen, setAdminOpen] = useState(false);
   const [partnerOpen, setPartnerOpen] = useState(false);
@@ -346,7 +346,7 @@ function App() {
           </nav>
           <div className="dt-header-actions-v2">
             <button type="button" className="dt-header-icon-button" onClick={() => setBookingLookupOpen(true)} aria-label="Миний цаг" title="Миний цаг"><Bell size={18} /><i /></button>
-            <button type="button" className="appearance-theme-button dt-theme-button-v2" onClick={() => setUserTheme((current) => current === 'dark' ? 'light' : 'dark')} aria-label={userTheme === 'dark' ? 'Өдрийн загвар сонгох' : 'Шөнийн загвар сонгох'} title={userTheme === 'dark' ? 'Өдрийн загвар' : 'Шөнийн загвар'}>{userTheme === 'dark' ? <Sun size={17} /> : <Moon size={17} />}</button>
+            <button type="button" className="appearance-theme-button dt-theme-button-v2" onClick={() => setUserTheme((current) => current === 'light' ? 'dark' : current === 'dark' ? 'glass' : 'light')} aria-label={userTheme === 'light' ? 'Шөнийн загвар сонгох' : userTheme === 'dark' ? 'Glass загвар сонгох' : 'Өдрийн загвар сонгох'} title={userTheme === 'light' ? 'Шөнийн загвар' : userTheme === 'dark' ? 'Glass загвар' : 'Өдрийн загвар'}>{userTheme === 'light' ? <Moon size={17} /> : userTheme === 'dark' ? <Sparkles size={17} /> : <Sun size={17} />}</button>
             <button className="admin-entry-button dt-staff-button-v2" onClick={() => { setActiveMobileTab('staff'); setAdminOpen(true); }}><ShieldCheck size={16} /> Ажилтны хэсэг</button>
           </div>
           <button className="mobile-menu-button dt-menu-button-v2" onClick={() => setMobileMenu((open) => !open)} aria-label={mobileMenu ? 'Цэс хаах' : 'Цэс нээх'} aria-expanded={mobileMenu} aria-controls="public-main-navigation">{mobileMenu ? <X size={20} /> : <Menu size={20} />}</button>
